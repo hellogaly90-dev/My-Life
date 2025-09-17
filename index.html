@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Mon Portfolio Personnel</title>
+  <style>
+    /* Reset minimal */
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(135deg, #a8edea, #fed6e3);
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 20px;
+      color: #333;
+    }
+
+    .portfolio-container {
+      background: white;
+      max-width: 700px;
+      padding: 40px 50px;
+      border-radius: 15px;
+      box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+      overflow-y: auto;
+      max-height: 90vh;
+    }
+
+    h1 {
+      color: #ff6f91;
+      text-align: center;
+      margin-bottom: 30px;
+      font-weight: 700;
+      font-size: 2.8rem;
+    }
+
+    img {
+      display: block;
+      margin: 0 auto 30px auto;
+      width: 200px;
+      height: auto;
+      border-radius: 12px;
+      box-shadow: 0 6px 18px rgba(255,111,145,0.3);
+      object-fit: cover;
+    }
+
+    p {
+      font-size: 1.1rem;
+      line-height: 1.7;
+      margin-bottom: 20px;
+      color: #555;
+    }
+
+    /* Lien "Me contacter" */
+    .contact-link-container {
+      text-align: center;
+      margin-top: 30px;
+    }
+
+    .contact-link-container a {
+      text-decoration: none;
+      color: #ff6f91;
+      font-weight: 600;
+      font-size: 1.1rem;
+      transition: color 0.3s ease;
+    }
+
+    .contact-link-container a:hover {
+      color: #ff4b69;
+    }
+
+    /* Scrollbar for overflow if needed */
+    .portfolio-container::-webkit-scrollbar {
+      width: 8px;
+    }
+    .portfolio-container::-webkit-scrollbar-thumb {
+      background: #ff6f91;
+      border-radius: 4px;
+    }
+    .portfolio-container::-webkit-scrollbar-track {
+      background: #f0f0f0;
+    }
+  </style>
+</head>
+<body>
+  <div class="portfolio-container">
+    <h1>Bienvenue sur mon portfolio !</h1>
+    <img src="images.jpg" alt="Photo de Joumana" />
+    <p>Je m'appelle Joumana, je suis passionné par le développement web et la création d'expériences numériques intuitives. Après avoir découvert la programmation par moi-même, j’ai décidé de me spécialiser dans les technologies web pour donner vie à mes idées et résoudre des problèmes concrets.</p>
+    <p>Je travaille principalement avec HTML, CSS, JavaScript, et j’explore aussi des frameworks comme React et Vue.js. J’aime apprendre de nouvelles choses, relever des défis techniques et créer des projets qui ont du sens.</p>
+    <p>Mon objectif est de devenir développeur front-end et de contribuer à des projets innovants qui améliorent la vie des utilisateurs. Je suis toujours à la recherche d’opportunités pour collaborer avec d’autres passionnés de technologie et pour continuer à développer mes compétences.</p>
+    <p>N’hésitez pas à parcourir mon portfolio pour découvrir mes projets, et à me contacter si vous souhaitez en savoir plus ou collaborer !</p>
+
+    <!-- Lien Me contacter -->
+    <div class="contact-link-container">
+      <a href="contact.html">Me contacter</a>
+    </div>
+  </div>
+</body>
+</html>
